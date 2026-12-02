@@ -18,6 +18,14 @@ My work brings software and teaching together. The projects here give you someth
 
 [Try the Catch Test](https://www.myaievolution.com/quiz). Read AI answers to six everyday situations and decide which ones hold up. The examples are fictional, and you don't need an account to try them.
 
+### Backup Brain: Personal AI OS Skill Pack
+
+[Get Backup Brain on Gumroad](https://chrystimom.gumroad.com/l/backup-brain-ai-os-skill). A guided `SKILL.md` builder, five core OS templates, and an offline browser workbook for Claude, Codex, and Antigravity. It interviews you step by step and builds a reusable setup with fallback rules and proof checks.
+
+### You're Still the Pilot: Microsoft Copilot Workbook
+
+[Get You're Still the Pilot on Gumroad](https://chrystimom.gumroad.com/l/youre-still-the-pilot-copilot). An interactive offline browser workbook covering safe Microsoft Copilot setup, task selection, prompting, verification checks, and human accountability.
+
 ## How I work
 
 I want to know where an answer came from, what the tool can do, and what proves the task is finished. Those questions shape both the software I build and the way I teach. A confident answer still needs a check.
@@ -26,4 +34,4 @@ My technical work includes JavaScript, React, Node.js, HTML, CSS, and Python. I 
 
 ## Work with me
 
-Visit [My AI Evolution](https://www.myaievolution.com/) for AI training, hands-on practice, and personal AI assistant coaching. Bring the work you're trying to do and the part where AI keeps getting stuck.
+Visit [My AI Evolution](https://www.myaievolution.com/) for AI training, hands-on practice, and personal AI assistant coaching, or subscribe to [Ms.Chrysti's Newsletter](https://mschrystis-newsletter.beehiiv.com/) for weekly practical AI breakdowns. Bring the work you're trying to do and the part where AI keeps getting stuck.
