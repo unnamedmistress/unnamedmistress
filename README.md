@@ -26,6 +26,10 @@ My work brings software and teaching together. The projects here give you someth
 
 [Get You're Still the Pilot on Gumroad](https://chrystimom.gumroad.com/l/youre-still-the-pilot-copilot). An interactive offline browser workbook covering safe Microsoft Copilot setup, task selection, prompting, verification checks, and human accountability.
 
+### Inventive Research Swarm (v6.1): Multi-Agent SQLite Research & Red-Team Engine
+
+[Get Inventive Research Swarm on Gumroad](https://chrystimom.gumroad.com/l/inventive-research-swarm). A local Python and SQLite multi-agent research engine for Claude Code, Codex, and Antigravity. It tracks claims, sources, and candidates on disk, runs independent fresh-context red-team passes to kill weak ideas, and requires zero API keys or external pip installs.
+
 ## How I work
 
 I want to know where an answer came from, what the tool can do, and what proves the task is finished. Those questions shape both the software I build and the way I teach. A confident answer still needs a check.
